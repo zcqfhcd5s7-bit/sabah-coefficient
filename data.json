@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:30:02.416Z",
+  "generatedAt": "2026-12-08T20:11:46.535Z",
   "source": {
     "matches": "https://match.uefa.com/v5/matches (official UEFA match feed)",
     "rules": "UEFA Champions League Regulations 2026/27, Annex D — Coefficient Ranking System",
@@ -762,24 +762,64 @@
       "leg": null,
       "kickOff": "2026-12-08T17:45:00Z",
       "date": "2026-12-08",
-      "status": "UPCOMING",
+      "status": "FINISHED",
       "isHome": false,
       "homeTeam": "Villarreal",
       "awayTeam": "Sabah",
       "homeCountry": "ESP",
       "awayCountry": "AZE",
-      "homeScore": null,
-      "awayScore": null,
-      "regular": null,
+      "homeScore": 4,
+      "awayScore": 2,
+      "regular": {
+        "away": 2,
+        "home": 4
+      },
       "aggregate": null,
-      "outcome": null,
+      "outcome": "loss",
       "opponent": "Villarreal",
       "opponentCountry": "ESP",
       "venueCity": "Villarreal",
       "venueName": "Estadio de la Cerámica",
       "tieWinnerId": null,
       "tieWinnerText": null,
-      "scorers": []
+      "scorers": [
+        {
+          "player": "Ayoze Pérez",
+          "minute": 10,
+          "forSabah": false,
+          "type": "SCORED"
+        },
+        {
+          "player": "Ayoze Pérez",
+          "minute": 12,
+          "forSabah": false,
+          "type": "SCORED"
+        },
+        {
+          "player": "Simić",
+          "minute": 27,
+          "forSabah": true,
+          "type": "SCORED"
+        },
+        {
+          "player": "Solvet",
+          "minute": 65,
+          "forSabah": true,
+          "type": "SCORED"
+        },
+        {
+          "player": "Gueye",
+          "minute": 71,
+          "forSabah": false,
+          "type": "SCORED"
+        },
+        {
+          "player": "Mikautadze",
+          "minute": 90,
+          "forSabah": false,
+          "type": "SCORED"
+        }
+      ]
     },
     {
       "id": "2049678",
@@ -841,69 +881,6 @@
     }
   ],
   "lastResult": {
-    "id": "2049642",
-    "competition": "UCL",
-    "roundName": "League phase",
-    "roundType": "GROUP_STANDINGS",
-    "roundMode": "GROUP",
-    "matchdayNo": 5,
-    "leg": null,
-    "kickOff": "2026-11-25T17:45:00Z",
-    "date": "2026-11-25",
-    "status": "FINISHED",
-    "isHome": true,
-    "homeTeam": "Sabah",
-    "awayTeam": "Barcelona",
-    "homeCountry": "AZE",
-    "awayCountry": "ESP",
-    "homeScore": 1,
-    "awayScore": 4,
-    "regular": {
-      "away": 4,
-      "home": 1
-    },
-    "aggregate": null,
-    "outcome": "loss",
-    "opponent": "Barcelona",
-    "opponentCountry": "ESP",
-    "venueCity": "Baku",
-    "venueName": "Baku Olympic Stadium",
-    "tieWinnerId": null,
-    "tieWinnerText": null,
-    "scorers": [
-      {
-        "player": "Gordon",
-        "minute": 31,
-        "forSabah": false,
-        "type": "SCORED"
-      },
-      {
-        "player": "Gordon",
-        "minute": 51,
-        "forSabah": false,
-        "type": "SCORED"
-      },
-      {
-        "player": "Adeyemi",
-        "minute": 55,
-        "forSabah": false,
-        "type": "SCORED"
-      },
-      {
-        "player": "Jesus",
-        "minute": 60,
-        "forSabah": false,
-        "type": "SCORED"
-      },
-      {
-        "player": "Mickels",
-        "minute": 63,
-        "forSabah": true,
-        "type": "SCORED"
-      }
-    ]
-  },
-  "nextMatch": {
     "id": "2049649",
     "competition": "UCL",
     "roundName": "League phase",
@@ -913,21 +890,90 @@
     "leg": null,
     "kickOff": "2026-12-08T17:45:00Z",
     "date": "2026-12-08",
-    "status": "UPCOMING",
+    "status": "FINISHED",
     "isHome": false,
     "homeTeam": "Villarreal",
     "awayTeam": "Sabah",
     "homeCountry": "ESP",
     "awayCountry": "AZE",
+    "homeScore": 4,
+    "awayScore": 2,
+    "regular": {
+      "away": 2,
+      "home": 4
+    },
+    "aggregate": null,
+    "outcome": "loss",
+    "opponent": "Villarreal",
+    "opponentCountry": "ESP",
+    "venueCity": "Villarreal",
+    "venueName": "Estadio de la Cerámica",
+    "tieWinnerId": null,
+    "tieWinnerText": null,
+    "scorers": [
+      {
+        "player": "Ayoze Pérez",
+        "minute": 10,
+        "forSabah": false,
+        "type": "SCORED"
+      },
+      {
+        "player": "Ayoze Pérez",
+        "minute": 12,
+        "forSabah": false,
+        "type": "SCORED"
+      },
+      {
+        "player": "Simić",
+        "minute": 27,
+        "forSabah": true,
+        "type": "SCORED"
+      },
+      {
+        "player": "Solvet",
+        "minute": 65,
+        "forSabah": true,
+        "type": "SCORED"
+      },
+      {
+        "player": "Gueye",
+        "minute": 71,
+        "forSabah": false,
+        "type": "SCORED"
+      },
+      {
+        "player": "Mikautadze",
+        "minute": 90,
+        "forSabah": false,
+        "type": "SCORED"
+      }
+    ]
+  },
+  "nextMatch": {
+    "id": "2049678",
+    "competition": "UCL",
+    "roundName": "League phase",
+    "roundType": "GROUP_STANDINGS",
+    "roundMode": "GROUP",
+    "matchdayNo": 7,
+    "leg": null,
+    "kickOff": "2027-01-20T17:45:00Z",
+    "date": "2027-01-20",
+    "status": "UPCOMING",
+    "isHome": true,
+    "homeTeam": "Sabah",
+    "awayTeam": "Napoli",
+    "homeCountry": "AZE",
+    "awayCountry": "ITA",
     "homeScore": null,
     "awayScore": null,
     "regular": null,
     "aggregate": null,
     "outcome": null,
-    "opponent": "Villarreal",
-    "opponentCountry": "ESP",
-    "venueCity": "Villarreal",
-    "venueName": "Estadio de la Cerámica",
+    "opponent": "Napoli",
+    "opponentCountry": "ITA",
+    "venueCity": "Baku",
+    "venueName": "Baku Olympic Stadium",
     "tieWinnerId": null,
     "tieWinnerText": null,
     "scorers": []
@@ -937,12 +983,12 @@
     "reachedLeaguePhase": true,
     "eliminatedAt": null,
     "leaguePhase": {
-      "played": 5,
+      "played": 6,
       "total": 8,
-      "remaining": 3,
+      "remaining": 2,
       "wins": 1,
       "draws": 0,
-      "losses": 4,
+      "losses": 5,
       "matchPoints": 2
     },
     "guaranteedMinimum": 0,
@@ -956,21 +1002,21 @@
     "note": "League phase in progress — match points banked so far."
   },
   "officialRanking": {
-    "position": 137,
+    "position": 138,
     "club": "Sabah",
     "country": "AZE",
     "points": 14,
     "trend": "DOWN",
     "isSabah": true,
     "ofTotal": 415,
-    "lastUpdated": "2026-11-26T21:57:45+0000",
-    "matchesCounted": 5,
+    "lastUpdated": "2026-12-08T19:40:46+0000",
+    "matchesCounted": 6,
     "seasonBreakdown": [
       {
         "season": 2027,
         "points": 8,
         "bonus": 6,
-        "matches": 5,
+        "matches": 6,
         "seasonPosition": 40
       },
       {
@@ -997,31 +1043,31 @@
     ],
     "neighbours": [
       {
-        "position": 134,
+        "position": 135,
         "club": "Santa Clara",
         "country": "POR",
         "points": 14.03,
-        "trend": "UP",
-        "isSabah": false
-      },
-      {
-        "position": 135,
-        "club": "Arouca",
-        "country": "POR",
-        "points": 14.03,
-        "trend": "UP",
+        "trend": "DOWN",
         "isSabah": false
       },
       {
         "position": 136,
-        "club": "Gil Vicente",
+        "club": "Arouca",
         "country": "POR",
         "points": 14.03,
-        "trend": "UP",
+        "trend": "DOWN",
         "isSabah": false
       },
       {
         "position": 137,
+        "club": "Gil Vicente",
+        "country": "POR",
+        "points": 14.03,
+        "trend": "DOWN",
+        "isSabah": false
+      },
+      {
+        "position": 138,
         "club": "Sabah",
         "country": "AZE",
         "points": 14,
@@ -1029,7 +1075,7 @@
         "isSabah": true
       },
       {
-        "position": 138,
+        "position": 139,
         "club": "Univ. Craiova",
         "country": "ROU",
         "points": 14,
@@ -1037,7 +1083,7 @@
         "isSabah": false
       },
       {
-        "position": 139,
+        "position": 140,
         "club": "Borac",
         "country": "BIH",
         "points": 13.625,
@@ -1045,11 +1091,11 @@
         "isSabah": false
       },
       {
-        "position": 140,
-        "club": "Viking",
-        "country": "NOR",
-        "points": 13.5,
-        "trend": "DOWN",
+        "position": 141,
+        "club": "Sint-Truidense",
+        "country": "BEL",
+        "points": 13.05,
+        "trend": "STABLE",
         "isSabah": false
       }
     ],
@@ -1063,7 +1109,7 @@
         "isSabah": false
       },
       {
-        "position": 137,
+        "position": 138,
         "club": "Sabah",
         "country": "AZE",
         "points": 14,
@@ -1075,7 +1121,7 @@
         "club": "Zire",
         "country": "AZE",
         "points": 7,
-        "trend": "DOWN",
+        "trend": "STABLE",
         "isSabah": false
       },
       {
@@ -1083,7 +1129,7 @@
         "club": "Neftchi",
         "country": "AZE",
         "points": 5.5,
-        "trend": "DOWN",
+        "trend": "STABLE",
         "isSabah": false
       },
       {
@@ -1091,7 +1137,7 @@
         "club": "Araz-Naxçıvan",
         "country": "AZE",
         "points": 4.837,
-        "trend": "DOWN",
+        "trend": "STABLE",
         "isSabah": false
       },
       {
@@ -1099,7 +1145,7 @@
         "club": "Sumqayıt",
         "country": "AZE",
         "points": 4.837,
-        "trend": "DOWN",
+        "trend": "STABLE",
         "isSabah": false
       },
       {
@@ -1107,7 +1153,7 @@
         "club": "Gabala",
         "country": "AZE",
         "points": 4.837,
-        "trend": "DOWN",
+        "trend": "STABLE",
         "isSabah": false
       }
     ]

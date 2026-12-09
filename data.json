@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:26:16.332Z",
+  "generatedAt": "2026-12-09T20:28:29.602Z",
   "source": {
     "matches": "https://match.uefa.com/v5/matches (official UEFA match feed)",
     "rules": "UEFA Champions League Regulations 2026/27, Annex D — Coefficient Ranking System",
@@ -1009,7 +1009,7 @@
     "trend": "DOWN",
     "isSabah": true,
     "ofTotal": 415,
-    "lastUpdated": "2026-12-08T22:02:39+0000",
+    "lastUpdated": "2026-12-09T19:40:16+0000",
     "matchesCounted": 6,
     "seasonBreakdown": [
       {

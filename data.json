@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:28:29.602Z",
+  "generatedAt": "2026-12-10T09:19:40.778Z",
   "source": {
     "matches": "https://match.uefa.com/v5/matches (official UEFA match feed)",
     "rules": "UEFA Champions League Regulations 2026/27, Annex D — Coefficient Ranking System",
@@ -1009,7 +1009,7 @@
     "trend": "DOWN",
     "isSabah": true,
     "ofTotal": 415,
-    "lastUpdated": "2026-12-09T19:40:16+0000",
+    "lastUpdated": "2026-12-09T21:57:53+0000",
     "matchesCounted": 6,
     "seasonBreakdown": [
       {
@@ -1017,7 +1017,7 @@
         "points": 8,
         "bonus": 6,
         "matches": 6,
-        "seasonPosition": 41
+        "seasonPosition": 42
       },
       {
         "season": 2026,
@@ -1046,7 +1046,7 @@
         "position": 135,
         "club": "Santa Clara",
         "country": "POR",
-        "points": 14.07,
+        "points": 14.15,
         "trend": "DOWN",
         "isSabah": false
       },
@@ -1054,7 +1054,7 @@
         "position": 136,
         "club": "Arouca",
         "country": "POR",
-        "points": 14.07,
+        "points": 14.15,
         "trend": "DOWN",
         "isSabah": false
       },
@@ -1062,7 +1062,7 @@
         "position": 137,
         "club": "Gil Vicente",
         "country": "POR",
-        "points": 14.07,
+        "points": 14.15,
         "trend": "DOWN",
         "isSabah": false
       },

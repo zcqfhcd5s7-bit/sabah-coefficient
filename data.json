@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:19:40.778Z",
+  "generatedAt": "2026-12-11T03:11:31.759Z",
   "source": {
     "matches": "https://match.uefa.com/v5/matches (official UEFA match feed)",
     "rules": "UEFA Champions League Regulations 2026/27, Annex D — Coefficient Ranking System",
@@ -1002,14 +1002,14 @@
     "note": "League phase in progress — match points banked so far."
   },
   "officialRanking": {
-    "position": 138,
+    "position": 140,
     "club": "Sabah",
     "country": "AZE",
     "points": 14,
     "trend": "DOWN",
     "isSabah": true,
     "ofTotal": 415,
-    "lastUpdated": "2026-12-09T21:57:53+0000",
+    "lastUpdated": "2026-12-10T22:06:16+0000",
     "matchesCounted": 6,
     "seasonBreakdown": [
       {
@@ -1017,7 +1017,7 @@
         "points": 8,
         "bonus": 6,
         "matches": 6,
-        "seasonPosition": 42
+        "seasonPosition": 47
       },
       {
         "season": 2026,
@@ -1043,31 +1043,31 @@
     ],
     "neighbours": [
       {
-        "position": 135,
+        "position": 137,
         "club": "Santa Clara",
         "country": "POR",
-        "points": 14.15,
-        "trend": "DOWN",
-        "isSabah": false
-      },
-      {
-        "position": 136,
-        "club": "Arouca",
-        "country": "POR",
-        "points": 14.15,
-        "trend": "DOWN",
-        "isSabah": false
-      },
-      {
-        "position": 137,
-        "club": "Gil Vicente",
-        "country": "POR",
-        "points": 14.15,
+        "points": 14.23,
         "trend": "DOWN",
         "isSabah": false
       },
       {
         "position": 138,
+        "club": "Arouca",
+        "country": "POR",
+        "points": 14.23,
+        "trend": "DOWN",
+        "isSabah": false
+      },
+      {
+        "position": 139,
+        "club": "Gil Vicente",
+        "country": "POR",
+        "points": 14.23,
+        "trend": "DOWN",
+        "isSabah": false
+      },
+      {
+        "position": 140,
         "club": "Sabah",
         "country": "AZE",
         "points": 14,
@@ -1075,15 +1075,7 @@
         "isSabah": true
       },
       {
-        "position": 139,
-        "club": "Univ. Craiova",
-        "country": "ROU",
-        "points": 14,
-        "trend": "DOWN",
-        "isSabah": false
-      },
-      {
-        "position": 140,
+        "position": 141,
         "club": "Borac",
         "country": "BIH",
         "points": 13.625,
@@ -1091,25 +1083,33 @@
         "isSabah": false
       },
       {
-        "position": 141,
+        "position": 142,
         "club": "Sint-Truidense",
         "country": "BEL",
-        "points": 13.05,
-        "trend": "STABLE",
+        "points": 13.25,
+        "trend": "DOWN",
+        "isSabah": false
+      },
+      {
+        "position": 143,
+        "club": "Charleroi",
+        "country": "BEL",
+        "points": 13.25,
+        "trend": "DOWN",
         "isSabah": false
       }
     ],
     "association": [
       {
-        "position": 61,
+        "position": 62,
         "club": "Qarabağ",
         "country": "AZE",
         "points": 36.25,
-        "trend": "STABLE",
+        "trend": "DOWN",
         "isSabah": false
       },
       {
-        "position": 138,
+        "position": 140,
         "club": "Sabah",
         "country": "AZE",
         "points": 14,
@@ -1117,19 +1117,19 @@
         "isSabah": true
       },
       {
-        "position": 225,
+        "position": 226,
         "club": "Zire",
         "country": "AZE",
         "points": 7,
-        "trend": "STABLE",
+        "trend": "DOWN",
         "isSabah": false
       },
       {
-        "position": 270,
+        "position": 275,
         "club": "Neftchi",
         "country": "AZE",
         "points": 5.5,
-        "trend": "STABLE",
+        "trend": "DOWN",
         "isSabah": false
       },
       {
